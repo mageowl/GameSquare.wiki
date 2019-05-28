@@ -1,7 +1,7 @@
 # Welcome to the GameSquare wiki!
 
 ### Useful pages:
-* [Classes](./Classes)
+* [[Classes]]
 * Scene
 * ViewPort
 * HTML Canvas
