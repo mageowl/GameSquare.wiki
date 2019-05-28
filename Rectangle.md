@@ -1,6 +1,10 @@
 # Class: Rectangle
 `new GameSquare.Rectangle(config)`
 ### Extends `GameSquare.Object2D`
+### Jump to...
+1. [Config](#Config)
+2. [Methods](#Methods)
+3. [Values](#Values)
 
 ## Config
 
