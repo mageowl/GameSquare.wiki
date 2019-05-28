@@ -1,6 +1,6 @@
 # Class: Rectangle
 `new GameSquare.Rectangle(config)`
-### Extends `GameSuare.Object2D`
+### Extends `GameSquare.Object2D`
 
 ## Config
 
