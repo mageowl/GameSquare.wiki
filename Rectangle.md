@@ -18,18 +18,10 @@
 
 ## Methods
 
-`add(@Object2D obj)`: Adds obj as a child of the rectangle.
-
-`destroy()`: Destroys the rectangle, and calls the `ondestroy` event.
+None.
 
 ## Values
 
-`@Object2D parent`: The parent of the rectangle.
+`@Int width`: The width of the rectangle.
 
-`@Array[Object2D] children` (read-only): The children of the rectangle.
-
-`@JsObject componentLoadConfig`:
-
-* `@Object2D thisObj`: The rectangle.
-* `@Array[String] addedComponents`: The components added to the rectangle.
-* `@JsObject componentData` (DNE): Data from added components.
+`@Int height`: The height of the rectangle.
