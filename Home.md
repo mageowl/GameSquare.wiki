@@ -2,8 +2,9 @@
 
 ### Useful pages:
 * [[Classes]]
-* Scene
-* ViewPort
+* [[Scene]]
+* [[ViewPort]]
 * HTML Canvas
+* [[GameSquare Object]]
 
 We mostly just have reference here.
